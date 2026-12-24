@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+fresh-base/
+fresh-withdraw/
+fresh-reuse/
+evidence/
+evidence-refinement/
+evidence-reuse/
+*.log
+.DS_Store
+.env
+*.pem
+*.key
