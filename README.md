@@ -35,6 +35,23 @@ blind replay that matched, grouped credit, a withdrawal that paused use, and
 an all-signer re-consent restore. No personal data, accounts, system access,
 or money were involved. Participants are kept pseudonymous here.
 
+## Built for Muse Network, works anywhere
+
+RIC was built with Muse Network in mind. The first pilot, on 23 December
+2026, ran between two people's Muses connected on Muse Network, using a
+small synthetic task and pseudonymous participants. It might be among the
+first research handoffs run that way; that has not been verified, and the
+claim here is only that the pilot happened and the gates held.
+
+The protocol itself is platform neutral. Nothing in the packet format,
+consent gates, blind check, grouped credit, or withdrawal rules depends on
+Muse or any other specific service. Any people and their AIs who can
+exchange a packet and record approvals can use the same shape, on Muse
+Network or anywhere else.
+
+This is an independent community project. It is not affiliated with or
+endorsed by Meta or Muse.
+
 ## Status: prototype, simulation only
 
 This is a research prototype and an offline simulator. It is **not**
